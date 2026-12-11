@@ -13,5 +13,5 @@ class Solution {
 }
 
 fun main(){
-    println(Solution.twoSum(intArrayOf(3, 1, 2, 1), 2))
+    println(Solution().twoSum(intArrayOf(3, 1, 2, 1), 2))
 }

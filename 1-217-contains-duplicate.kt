@@ -10,5 +10,5 @@ class Solution {
 }
 
 fun main(){
-    println(Solution.containsDuplicate(intArrayOf(3, 1, 2, 1)))
+    println(Solution().containsDuplicate(intArrayOf(3, 1, 2, 1)))
 }
