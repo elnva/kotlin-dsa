@@ -15,6 +15,7 @@ class Solution {
             if(root==null || elements.size == k) return
             dfs(root.left)
             elements.add(root.`val`)
+            if (elements.size == k) return // chatgpt bunu da ekletti sag tarafa da girmiyoruz
             dfs(root.right)
         }
         dfs(root)
